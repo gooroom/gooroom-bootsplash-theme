@@ -25,12 +25,12 @@ win_height = Window.GetHeight();
 # logo image
 width_ratio = 9.4;
 height_ratio = 23.1;
-y_ratio = 38;
+y_ratio = 45;
 logo = Image ("gooroom-symbol.png");
 #logo.width = win_width * width_ratio / 100;
 #logo.height = win_height * height_ratio / 100;
-logo.width = 120;
-logo.height = 136;
+logo.width = 564;
+logo.height = 64;
 logo.image = logo.Scale (logo.width, logo.height);
 logo.x = Window.GetX() + win_width / 2 - logo.width / 2;
 logo.y = Window.GetY() + win_height * y_ratio / 100;
@@ -40,42 +40,6 @@ logo.sprite.SetImage (logo.image);
 logo.sprite.SetX (logo.x);
 logo.sprite.SetY (logo.y);
 logo.sprite.SetOpacity (1);
-
-# gooroom name
-width_ratio = 0.094;
-height_ratio = 0.024;
-y_ratio = 0.901;
-#gooroom_name = Image ("black.png");
-##gooroom_name.width = win_width * width_ratio;
-##gooroom_name.height = win_height * height_ratio;
-#gooroom_name.width = 120;
-#gooroom_name.height = 19.2;
-#gooroom_name.image = gooroom_name.Scale (gooroom_name.width, gooroom_name.height);
-#gooroom_name.x = Window.GetX() + win_width / 2 - gooroom_name.width / 2;
-#gooroom_name.y = Window.GetY() + win_height * y_ratio;
-#
-#gooroom_name.sprite = Sprite ();
-#gooroom_name.sprite.SetImage (gooroom_name.image);
-#gooroom_name.sprite.SetX (gooroom_name.x);
-#gooroom_name.sprite.SetY (gooroom_name.y);
-#gooroom_name.sprite.SetOpacity (1);
-
-# white name
-gooroom_name = Image ("white.png");
-#gooroom_name.width = win_width * width_ratio;
-#gooroom_name.height = win_height * height_ratio;
-gooroom_name.width = 120;
-gooroom_name.height = 19.2;
-gooroom_name.image = gooroom_name.Scale (gooroom_name.width, gooroom_name.height);
-gooroom_name.x = Window.GetX() + win_width / 2 - gooroom_name.width / 2;
-gooroom_name.y = Window.GetY() + win_height * y_ratio;
-
-gooroom_name.sprite = Sprite ();
-gooroom_name.sprite.SetImage (gooroom_name.image);
-gooroom_name.sprite.SetX (gooroom_name.x);
-gooroom_name.sprite.SetY (gooroom_name.y);
-gooroom_name.sprite.SetOpacity (1);
-
 
 # white
 #Window.SetBackgroundTopColor (0.88, 0.88, 0.88);
