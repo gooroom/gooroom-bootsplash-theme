@@ -1,3 +1,13 @@
+gooroom-bootsplash-theme (4.0.0+grm4u1) unstable; urgency=medium
+
+  [ jongkyung.woo ]
+  * [320f40e5] Rebuild on gooroom-4.0
+
+  [ boyeon.choi ]
+  * [84225e0d] Change gooroom logo
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sat, 09 Mar 2024 18:03:27 +0900
+
 gooroom-bootsplash-theme (1.0.0+grm3u1) unstable; urgency=medium
 
   [ jongkyung.woo ]
