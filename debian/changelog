@@ -1,3 +1,9 @@
+gooroom-bootsplash-theme (5.0.0+grm5u1) gooroom-5.0; urgency=medium
+
+  * local package: Release for gooroom-5.0
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Thu, 07 May 2026 15:59:21 +0900
+
 gooroom-bootsplash-theme (5.0.0+grm5~alpha2) unstable; urgency=medium
 
   * Add fontconfig dependency for plymouth initramfs hook
