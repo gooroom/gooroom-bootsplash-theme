@@ -1,3 +1,9 @@
+gooroom-bootsplash-theme (4.0.1+grm4u1) unstable; urgency=medium
+
+  * [#1406] Show the boot splash on installed systems from the first boot.
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sat, 03 Oct 2026 06:50:23 +0900
+
 gooroom-bootsplash-theme (4.0.0+grm4u1) unstable; urgency=medium
 
   [ jongkyung.woo ]
