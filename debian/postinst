@@ -1,10 +1,31 @@
 #!/bin/sh
+set -e
 
-# add splash to GRUB_CMDLINE_LINUX_DEFAULT
-/usr/share/plymouth/themes/gooroom-logo/bootsplash-postinst
+case "$1" in
+    configure)
+        # The splash kernel argument comes from /etc/default/grub.d/gooroom-splash.cfg.
+        # Regenerate grub.cfg only where one already exists; grub-probe fails in a
+        # chroot (live-build), and the installer runs update-grub on the target.
+        if [ -x /usr/sbin/update-grub ] && [ -e /boot/grub/grub.cfg ]; then
+            update-grub || echo "gooroom-bootsplash-theme: update-grub failed" >&2
+        fi
 
-# update grub
-update-grub
+        # -R also rebuilds the initramfs. Keep the theme selection even when
+        # the initramfs cannot be rebuilt here.
+        plymouth-set-default-theme -R gooroom-logo \
+            || plymouth-set-default-theme gooroom-logo \
+            || echo "gooroom-bootsplash-theme: could not set the default theme" >&2
+        ;;
 
-# set
-plymouth-set-default-theme -R gooroom-logo
+    abort-upgrade|abort-remove|abort-deconfigure)
+        ;;
+
+    *)
+        echo "postinst called with unknown argument '$1'" >&2
+        exit 1
+        ;;
+esac
+
+#DEBHELPER#
+
+exit 0
